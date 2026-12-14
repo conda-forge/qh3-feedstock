@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: qh3
-  version: "2.1.1"
+  version: "2.1.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/qh3-${{ version }}.tar.gz
-  sha256: 93fd537355498e8a4b1110365fe33b87259535ca59b2aff0dc6d424b71389915
+  sha256: ccf0b12a86420215efd756992e210cd0b1f76db64511a5071cdbb1d00f8284d8
 
 build:
   number: 0
