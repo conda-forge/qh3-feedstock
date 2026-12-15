@@ -13,7 +13,7 @@ source:
   sha256: ccf0b12a86420215efd756992e210cd0b1f76db64511a5071cdbb1d00f8284d8
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       OPENSSL_DIR: $PREFIX
